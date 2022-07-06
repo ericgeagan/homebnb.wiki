@@ -26,3 +26,12 @@ Reviews
 
 ### Home Page
 `GET /`
+
+### Profile Page
+`GET /users/show`
+
+### Home Listing Page
+`GET /home/:id`
+
+### Bookings Page
+`GET /booking/:id`
