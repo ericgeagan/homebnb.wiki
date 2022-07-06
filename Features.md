@@ -18,3 +18,14 @@ HomeBnB, a home rental app, is a website for users to list their homes for renta
 ## 4. Bookings
 * Logged in users can create a booking for homes they want to reserve.
 * Logged in users edit and delete future bookings so that they can manage their reservations.
+
+## 5. (Bonus) Reviews
+* Logged in users can post reviews of homes they've reserved.
+* Logged in users can edit and delete their own reviews.
+* All users can view reviews for a home listing.
+
+## 6. (Bonus) Categories
+* All users can view the category buttons to find homes that fit their desires.
+
+## 7. (Bonus) Search Bar
+* All users can utilize a search bar to find the right home for them.
