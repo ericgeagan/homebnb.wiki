@@ -1,3 +1,5 @@
+# Wireframes
+
 ### Home Page:
 ![1](https://user-images.githubusercontent.com/55807053/177453434-0bfb51f2-329d-4f4f-97ad-28473ea734e0.jpg)
 
@@ -20,4 +22,7 @@ Dates
 Reviews
 ![6](https://user-images.githubusercontent.com/55807053/177455495-e785538f-9a2e-48b9-93d7-ceed6701233c.png)
 
+# Front End Routes
 
+### Home Page
+`GET /`
